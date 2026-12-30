@@ -1,0 +1,21 @@
+{
+  "name": "supermercado-agent-taller",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "type": "module",
+  "description": "Agente web de supermercado con JavaScript, Express y OpenAI Responses API",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.0",
+    "express": "^5.1.0",
+    "openai": "^7.79.0"
+  }
+}

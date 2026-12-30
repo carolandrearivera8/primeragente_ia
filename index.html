@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b32">
+  <title>Mercadito | Asistente del supermercado</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">M</div>
+      <div>
+        <p class="eyebrow">SUPERMERCADO DEMO</p>
+        <h1>Mercadito</h1>
+      </div>
+      <span class="status"><span class="status-dot"></span> Asistente de prueba</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">AGENTE DE IA + JAVASCRIPT</p>
+      <h2>Tu compra empieza con una pregunta.</h2>
+      <p>Consulta productos, revisa existencias y calcula una vista previa del carrito con datos de prueba.</p>
+    </section>
+
+    <section class="chat-card" aria-label="Chat con Mercadito">
+      <div class="chat-heading">
+        <div>
+          <h3>Habla con Mercadito</h3>
+          <p>Catálogo ficticio · Valores en pesos colombianos</p>
+        </div>
+        <button id="resetChat" class="reset-button" type="button">Nueva conversación</button>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="message assistant-message">
+          <div class="avatar">M</div>
+          <div class="bubble">¡Hola! Soy Mercadito. Puedo buscar productos y consultar inventario. ¿Qué necesitas hoy?</div>
+        </div>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <label class="sr-only" for="messageInput">Escribe tu mensaje</label>
+        <input id="messageInput" name="message" type="text" maxlength="1500"
+               placeholder="Ej. ¿Cuánto cuesta el arroz?" autocomplete="off" required>
+        <button id="sendButton" type="submit">Enviar <span aria-hidden="true">➜</span></button>
+      </form>
+      <p class="disclaimer">Demo académica: no cobra, confirma compras ni reserva inventario.</p>
+    </section>
+
+    <section class="suggestions" aria-label="Preguntas sugeridas">
+      <p class="eyebrow">PRUEBA CON UNA DE ESTAS PREGUNTAS</p>
+      <div class="suggestion-list">
+        <button class="suggestion" type="button" data-prompt="¿Qué productos hay en aseo?">Productos de aseo</button>
+        <button class="suggestion" type="button" data-prompt="¿Cuánta leche queda?">Consultar inventario</button>
+        <button class="suggestion" type="button"
+                data-prompt="Calcula 2 arroces y 1 cubeta de huevos.">Calcular mi carrito</button>
+      </div>
+    </section>
+
+    <footer>Proyecto didáctico · JavaScript · Node.js · Express · Responses API</footer>
+  </main>
+</body>
+</html>
